@@ -1,0 +1,390 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TERRA | Luxury Real Estate</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Montserrat:wght@200;300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- LOADER -->
+  <div id="loader">
+    <div class="loader-inner">
+      <div class="loader-logo">TERRA</div>
+      <div class="loader-bar"><div class="loader-progress"></div></div>
+      <div class="loader-text">Loading Experience...</div>
+    </div>
+  </div>
+
+  <!-- CURSOR -->
+  <div id="cursor"></div>
+  <div id="cursor-follower"></div>
+
+  <!-- NAV -->
+  <nav id="navbar">
+    <div class="nav-logo">TERRA</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#properties">Properties</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-cta">Book a Tour</div>
+    <div class="hamburger"><span></span><span></span><span></span></div>
+  </nav>
+
+  <!-- MOBILE MENU -->
+  <div class="mobile-menu">
+    <ul>
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#properties">Properties</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+
+  <!-- HERO SECTION -->
+  <section id="hero">
+    <canvas id="hero-canvas"></canvas>
+    <div class="hero-content">
+      <div class="hero-tag">Premium Living Spaces</div>
+      <h1 class="hero-title">
+        <span class="line">Find Your</span>
+        <span class="line italic">Dream</span>
+        <span class="line">Property</span>
+      </h1>
+      <p class="hero-sub">Curated luxury properties across the world's most coveted locations. Architecture meets artistry.</p>
+      <div class="hero-actions">
+        <button class="btn-primary" onclick="document.getElementById('properties').scrollIntoView({behavior:'smooth'})">Explore Properties</button>
+        <button class="btn-ghost">Watch Film ▶</button>
+      </div>
+    </div>
+    <div class="hero-scroll-hint">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><span class="stat-num" data-target="1200">0</span><span class="stat-label">Properties Sold</span></div>
+      <div class="stat"><span class="stat-num" data-target="98">0</span><span class="stat-label">% Client Satisfaction</span></div>
+      <div class="stat"><span class="stat-num" data-target="24">0</span><span class="stat-label">Years of Excellence</span></div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee-wrapper">
+    <div class="marquee-track">
+      <span>Luxury Villas</span><span>•</span>
+      <span>Penthouses</span><span>•</span>
+      <span>Beachfront Estates</span><span>•</span>
+      <span>Urban Residences</span><span>•</span>
+      <span>Mountain Retreats</span><span>•</span>
+      <span>Private Islands</span><span>•</span>
+      <span>Luxury Villas</span><span>•</span>
+      <span>Penthouses</span><span>•</span>
+      <span>Beachfront Estates</span><span>•</span>
+      <span>Urban Residences</span><span>•</span>
+      <span>Mountain Retreats</span><span>•</span>
+      <span>Private Islands</span><span>•</span>
+    </div>
+  </div>
+
+  <!-- PROPERTIES SECTION -->
+  <section id="properties">
+    <div class="section-header">
+      <div class="section-tag">Featured Listings</div>
+      <h2>Exceptional <em>Spaces</em></h2>
+      <p>Each property is a masterpiece — handpicked for those who demand the extraordinary.</p>
+    </div>
+
+    <div class="properties-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="villa">Villas</button>
+      <button class="filter-btn" data-filter="penthouse">Penthouses</button>
+      <button class="filter-btn" data-filter="estate">Estates</button>
+    </div>
+
+    <div class="properties-grid">
+
+      <div class="property-card" data-type="villa">
+        <div class="card-visual">
+          <canvas class="prop-canvas" data-shape="villa"></canvas>
+          <div class="card-badge">Featured</div>
+          <div class="card-price">$4,200,000</div>
+        </div>
+        <div class="card-info">
+          <h3>Azure Villa</h3>
+          <p class="card-location">📍 Malibu, California</p>
+          <div class="card-specs">
+            <span>🛏 5 Beds</span>
+            <span>🚿 4 Baths</span>
+            <span>📐 6,200 sq ft</span>
+          </div>
+          <div class="card-footer">
+            <span class="card-tag">Ocean View</span>
+            <button class="card-btn">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="property-card featured" data-type="penthouse">
+        <div class="card-visual">
+          <canvas class="prop-canvas" data-shape="penthouse"></canvas>
+          <div class="card-badge">New</div>
+          <div class="card-price">$8,900,000</div>
+        </div>
+        <div class="card-info">
+          <h3>Sky Penthouse</h3>
+          <p class="card-location">📍 Manhattan, New York</p>
+          <div class="card-specs">
+            <span>🛏 4 Beds</span>
+            <span>🚿 5 Baths</span>
+            <span>📐 4,800 sq ft</span>
+          </div>
+          <div class="card-footer">
+            <span class="card-tag">City View</span>
+            <button class="card-btn">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="property-card" data-type="estate">
+        <div class="card-visual">
+          <canvas class="prop-canvas" data-shape="estate"></canvas>
+          <div class="card-badge">Exclusive</div>
+          <div class="card-price">$12,500,000</div>
+        </div>
+        <div class="card-info">
+          <h3>Emerald Estate</h3>
+          <p class="card-location">📍 Beverly Hills, CA</p>
+          <div class="card-specs">
+            <span>🛏 8 Beds</span>
+            <span>🚿 7 Baths</span>
+            <span>📐 12,000 sq ft</span>
+          </div>
+          <div class="card-footer">
+            <span class="card-tag">Private Pool</span>
+            <button class="card-btn">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="property-card" data-type="villa">
+        <div class="card-visual">
+          <canvas class="prop-canvas" data-shape="villa2"></canvas>
+          <div class="card-badge">Hot</div>
+          <div class="card-price">$3,700,000</div>
+        </div>
+        <div class="card-info">
+          <h3>Coral Haven</h3>
+          <p class="card-location">📍 Miami Beach, Florida</p>
+          <div class="card-specs">
+            <span>🛏 4 Beds</span>
+            <span>🚿 3 Baths</span>
+            <span>📐 5,100 sq ft</span>
+          </div>
+          <div class="card-footer">
+            <span class="card-tag">Beachfront</span>
+            <button class="card-btn">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="property-card" data-type="penthouse">
+        <div class="card-visual">
+          <canvas class="prop-canvas" data-shape="penthouse2"></canvas>
+          <div class="card-badge">Premium</div>
+          <div class="card-price">$6,200,000</div>
+        </div>
+        <div class="card-info">
+          <h3>Horizon Loft</h3>
+          <p class="card-location">📍 Chicago, Illinois</p>
+          <div class="card-specs">
+            <span>🛏 3 Beds</span>
+            <span>🚿 3 Baths</span>
+            <span>📐 3,400 sq ft</span>
+          </div>
+          <div class="card-footer">
+            <span class="card-tag">Lake View</span>
+            <button class="card-btn">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="property-card" data-type="estate">
+        <div class="card-visual">
+          <canvas class="prop-canvas" data-shape="estate2"></canvas>
+          <div class="card-badge">Rare Find</div>
+          <div class="card-price">$18,000,000</div>
+        </div>
+        <div class="card-info">
+          <h3>Pinnacle Manor</h3>
+          <p class="card-location">📍 Aspen, Colorado</p>
+          <div class="card-specs">
+            <span>🛏 10 Beds</span>
+            <span>🚿 9 Baths</span>
+            <span>📐 15,000 sq ft</span>
+          </div>
+          <div class="card-footer">
+            <span class="card-tag">Mountain View</span>
+            <button class="card-btn">View Details →</button>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 3D GLOBE SECTION -->
+  <section id="globe-section">
+    <div class="globe-content">
+      <div class="section-tag">Global Reach</div>
+      <h2>Properties <em>Worldwide</em></h2>
+      <p>From Tokyo to Tuscany, we curate homes in the world's most extraordinary locations.</p>
+      <div class="globe-stats">
+        <div class="g-stat"><strong>40+</strong><span>Countries</span></div>
+        <div class="g-stat"><strong>200+</strong><span>Cities</span></div>
+        <div class="g-stat"><strong>5000+</strong><span>Listings</span></div>
+      </div>
+    </div>
+    <div class="globe-wrapper">
+      <canvas id="globe-canvas"></canvas>
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+  <section id="about">
+    <div class="about-visual">
+      <canvas id="about-canvas"></canvas>
+    </div>
+    <div class="about-content">
+      <div class="section-tag">Our Story</div>
+      <h2>Built on <em>Trust</em> & Elegance</h2>
+      <p>Since 2000, TERRA has been redefining luxury real estate. We don't just sell properties — we match visionary people with spaces that reflect their lives.</p>
+      <p>Our team of world-class architects, interior designers, and real estate advisors work together to present only the finest listings.</p>
+      <div class="about-values">
+        <div class="value-item">
+          <div class="value-icon">◈</div>
+          <div>
+            <strong>Curated Excellence</strong>
+            <p>Only the top 1% of properties make our portfolio.</p>
+          </div>
+        </div>
+        <div class="value-item">
+          <div class="value-icon">◈</div>
+          <div>
+            <strong>White Glove Service</strong>
+            <p>Dedicated agents available 24/7 for every client.</p>
+          </div>
+        </div>
+        <div class="value-item">
+          <div class="value-icon">◈</div>
+          <div>
+            <strong>Global Network</strong>
+            <p>Partnerships in 40+ countries and 200+ cities.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- TESTIMONIALS -->
+  <section id="testimonials">
+    <div class="section-header">
+      <div class="section-tag">Client Stories</div>
+      <h2>Words from Our <em>Clients</em></h2>
+    </div>
+    <div class="testimonials-track" id="testimonials-track">
+      <div class="testimonial-card">
+        <div class="quote">"TERRA found us the Malibu villa of our dreams. The process was seamless, the service impeccable."</div>
+        <div class="client"><strong>James & Sarah Mitchell</strong><span>Malibu, CA</span></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="quote">"Their eye for design and understanding of our lifestyle made every suggestion feel tailor-made."</div>
+        <div class="client"><strong>Rohan Kapoor</strong><span>New York, NY</span></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="quote">"We worked with three agencies before TERRA. The difference was night and day — true professionals."</div>
+        <div class="client"><strong>Isabella & Marco Romano</strong><span>Miami, FL</span></div>
+      </div>
+      <div class="testimonial-card">
+        <div class="quote">"They found us a property in Tuscany we didn't even know we wanted. Now we can't imagine life without it."</div>
+        <div class="client"><strong>David Chen</strong><span>San Francisco, CA</span></div>
+      </div>
+    </div>
+    <div class="testimonial-dots" id="testimonial-dots"></div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="contact-left">
+      <canvas id="contact-canvas"></canvas>
+    </div>
+    <div class="contact-right">
+      <div class="section-tag">Get in Touch</div>
+      <h2>Start Your <em>Journey</em></h2>
+      <p>Let our advisors guide you toward your perfect property. Schedule a private consultation today.</p>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required />
+          <input type="email" placeholder="Email Address" required />
+        </div>
+        <input type="text" placeholder="Phone Number" />
+        <select>
+          <option value="">Property Interest</option>
+          <option>Villa</option>
+          <option>Penthouse</option>
+          <option>Estate</option>
+          <option>Other</option>
+        </select>
+        <textarea placeholder="Tell us about your dream property..."></textarea>
+        <button type="submit" class="btn-primary">Send Message →</button>
+        <div class="form-success" id="formSuccess">✓ Message sent! We'll be in touch within 24 hours.</div>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">TERRA</div>
+        <p>Where luxury meets legacy. The world's most exclusive real estate experience.</p>
+      </div>
+      <div class="footer-links">
+        <div class="footer-col">
+          <strong>Properties</strong>
+          <a href="#">Villas</a>
+          <a href="#">Penthouses</a>
+          <a href="#">Estates</a>
+          <a href="#">New Listings</a>
+        </div>
+        <div class="footer-col">
+          <strong>Company</strong>
+          <a href="#">About Us</a>
+          <a href="#">Our Team</a>
+          <a href="#">Careers</a>
+          <a href="#">Press</a>
+        </div>
+        <div class="footer-col">
+          <strong>Connect</strong>
+          <a href="#">Instagram</a>
+          <a href="#">LinkedIn</a>
+          <a href="#">Twitter</a>
+          <a href="#">YouTube</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2025 TERRA Real Estate. All rights reserved.</span>
+      <span>Built by Aman — Full Stack 3D Web Developer</span>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
